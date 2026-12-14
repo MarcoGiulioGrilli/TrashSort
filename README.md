@@ -10,9 +10,24 @@ of the municipality (Madrid by default).
 
 | Milestone | Content | Where |
 |---|---|---|
-| 1 | Problem, requirements, architecture, Model Card (MobileNetV2) and Data Card (TrashNet) | `docs/Milestone1_report.pdf` |
-| 2 | Fine-tuning with a Design of Experiments (3² factorial with blocks, 45 runs) and final model | `docs/Milestone2_report.pdf`, `training/`, `results/` |
-| 3 | User interface and Docker container | this README, `app/`, `Dockerfile`, `docs/Milestone3_report.pdf` |
+| 1 | Problem, requirements, architecture, Model Card (MobileNetV2) and Data Card (TrashNet) | [Milestone 1 report](docs/Milestone1_report.pdf) |
+| 2 | Fine-tuning with a Design of Experiments (3² factorial with blocks, 45 runs) and final model | [Milestone 2 report](docs/Milestone2_report.pdf), [`training/`](training), [`results/`](results) |
+| 3 | User interface and Docker container | this README, [`app/`](app), [`Dockerfile`](Dockerfile), [Milestone 3 report](docs/Milestone3_report.pdf), [presentation](docs/Milestone3_presentation.pptx) |
+
+<p align="center"><img src="docs/screenshots/m_home.png" width="230" alt="Start screen"> <img src="docs/screenshots/m_result.png" width="230" alt="Confident result"> <img src="docs/screenshots/m_unsure.png" width="230" alt="Unsure result"></p>
+
+---
+
+## Documentation
+
+| Document | Content |
+|---|---|
+| [Milestone 1 report](docs/Milestone1_report.pdf) | Problem and context, functional and non-functional requirements (FR1–FR7, NFR1–NFR7), architecture, choice of the model, Model Card of MobileNetV2, Data Card of TrashNet |
+| [Milestone 2 report](docs/Milestone2_report.pdf) | Design of Experiments for fine-tuning: factors and levels, randomisation, ANOVA with blocks, assumptions (Shapiro-Wilk, Levene), Tukey HSD, estimated marginal means, final model and its Model Card |
+| [Milestone 3 report](docs/Milestone3_report.pdf) | Deployment architecture, DL component in production (TFLite, parity check, threshold, versioning), user interface, REST API, Docker packaging, verification (tests, end-to-end evaluation, photos from outside TrashNet, requirements), limitations |
+| [Milestone 3 presentation](docs/Milestone3_presentation.pptx) | Slides of the Milestone 3 presentation, with speaker notes |
+| [VERIFICATION.md](VERIFICATION.md) | Checklist and results of the Docker test on the 6 laptops |
+| [UI screenshots](docs/screenshots) | Citizen interface (phone and desktop) and admin page |
 
 ---
 
@@ -185,5 +200,5 @@ python eval/evaluate_deployed.py --url http://localhost:8000 --split data/test_s
 - The admin page uses one shared token; the service runs over plain HTTP. Fine for a demo, not for a public deployment.
 
 ## 7. Credits and licences
-- **TrashNet** dataset: G. Thung and M. Yang, 2016, https://github.com/garythung/trashnet (MIT licence).
-- **MobileNetV2**: M. Sandler et al., CVPR 2018; ImageNet weights distributed with Keras (Apache 2.0).
+- **TrashNet** dataset: G. Thung and M. Yang, “TrashNet: Dataset of images of trash”, 2016, https://github.com/garythung/trashnet (MIT licence).
+- **MobileNetV2**: M. Sandler, A. Howard, M. Zhu, A. Zhmoginov and L.-C. Chen, “MobileNetV2: Inverted residuals and linear bottlenecks”, CVPR 2018, pp. 4510–4520. ImageNet weights distributed with Keras (Apache 2.0).
