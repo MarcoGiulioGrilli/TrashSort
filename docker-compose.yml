@@ -5,7 +5,7 @@ services:
     ports:
       - "8000:8000"
     environment:
-      ADMIN_TOKEN: "trashsort-admin"   # change before any real use
+      ADMIN_TOKEN: "trashsort-admin"
       CONFIDENCE_THRESHOLD: "0.6"
     volumes:
       - trashsort-data:/data
