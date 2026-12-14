@@ -1,0 +1,13 @@
+{
+  "default_municipality": "Madrid",
+  "municipalities": {
+    "Madrid": {
+      "cardboard": {"container": "Blue container", "color": "#1F6FB2", "explanation": "Paper and cardboard go in the blue container. Fold boxes flat."},
+      "paper":     {"container": "Blue container", "color": "#1F6FB2", "explanation": "Paper and cardboard go in the blue container."},
+      "plastic":   {"container": "Yellow container", "color": "#E7B416", "explanation": "Plastic packaging goes in the yellow container."},
+      "metal":     {"container": "Yellow container", "color": "#E7B416", "explanation": "Cans and metal packaging go in the yellow container."},
+      "glass":     {"container": "Green igloo", "color": "#2E8B57", "explanation": "Glass bottles and jars go in the green igloo, without caps."},
+      "trash":     {"container": "Grey container (rest)", "color": "#6E6E6E", "explanation": "Non-recyclable waste goes in the grey container."}
+    }
+  }
+}

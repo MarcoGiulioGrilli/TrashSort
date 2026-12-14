@@ -1,0 +1,51 @@
+{
+  "cardboard": {
+    "precision": 0.8793103448275862,
+    "recall": 0.85,
+    "f1-score": 0.864406779661017,
+    "support": 60.0
+  },
+  "glass": {
+    "precision": 0.8375,
+    "recall": 0.881578947368421,
+    "f1-score": 0.8589743589743589,
+    "support": 76.0
+  },
+  "metal": {
+    "precision": 0.8108108108108109,
+    "recall": 0.967741935483871,
+    "f1-score": 0.8823529411764706,
+    "support": 62.0
+  },
+  "paper": {
+    "precision": 0.8333333333333334,
+    "recall": 0.898876404494382,
+    "f1-score": 0.8648648648648649,
+    "support": 89.0
+  },
+  "plastic": {
+    "precision": 0.9473684210526315,
+    "recall": 0.7397260273972602,
+    "f1-score": 0.8307692307692308,
+    "support": 73.0
+  },
+  "trash": {
+    "precision": 0.7333333333333333,
+    "recall": 0.55,
+    "f1-score": 0.6285714285714286,
+    "support": 20.0
+  },
+  "accuracy": 0.85,
+  "macro avg": {
+    "precision": 0.8402760405596159,
+    "recall": 0.8146538857906557,
+    "f1-score": 0.8216566006695617,
+    "support": 380.0
+  },
+  "weighted avg": {
+    "precision": 0.8543950500792129,
+    "recall": 0.85,
+    "f1-score": 0.8474813047505497,
+    "support": 380.0
+  }
+}

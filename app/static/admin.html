@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TrashSort Admin</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="logo" aria-hidden="true">♻</span> TrashSort · Admin</div>
+  <a href="/" style="color:var(--mint)">Back to app</a>
+</header>
+<main style="max-width:820px">
+  <section class="card">
+    <h2>Sign in</h2>
+    <div class="actions" style="justify-content:flex-start">
+      <input type="password" id="token" placeholder="Admin token" aria-label="Admin token">
+      <button class="btn primary" id="load">Load</button>
+    </div>
+    <p class="error" id="error" hidden></p>
+  </section>
+
+  <section class="card" id="statsCard" hidden>
+    <h2>Usage and accuracy (FR7)</h2>
+    <div class="grid" id="stats"></div>
+    <h3 style="margin-top:18px">Predicted classes</h3>
+    <div id="dist"></div>
+  </section>
+
+  <section class="card" id="mapCard" hidden>
+    <h2>Container mapping (FR6)</h2>
+    <p class="muted small">One entry per municipality and class: container name, colour and the sentence shown to the citizen.</p>
+    <textarea id="mapping" spellcheck="false"></textarea>
+    <div class="actions" style="justify-content:flex-start;margin-top:10px">
+      <button class="btn primary" id="save">Save mapping</button>
+      <span id="saved" class="thanks" hidden>Saved.</span>
+    </div>
+  </section>
+</main>
+<script>
+const $ = (id) => document.getElementById(id);
+const hdr = () => ({ "X-Admin-Token": $("token").value, "Content-Type": "application/json" });
+function err(m) { $("error").textContent = m; $("error").hidden = !m; }
+async function load() {
+  err("");
+  const s = await fetch("/api/admin/stats", { headers: hdr() });
+  if (!s.ok) { err((await s.json()).detail); return; }
+  const d = await s.json();
+  const pct = (v) => Math.round(v * 100) + "%";
+  const items = [["Requests", d.requests], ["Low-confidence share", pct(d.low_confidence_share)],
+    ["Feedback received", d.feedback_received], ["Corrected by users", pct(d.user_corrected_share)],
+    ["Photos kept (consent)", d.images_stored_with_consent], ["Avg. inference", (d.inference_ms_avg ?? "–") + " ms"]];
+  $("stats").innerHTML = items.map(([l, v]) => `<div class="stat"><div class="v">${v}</div><div class="l">${l}</div></div>`).join("");
+  const tot = Object.values(d.class_distribution).reduce((a, b) => a + b, 0) || 1;
+  $("dist").innerHTML = Object.entries(d.class_distribution).sort((a, b) => b[1] - a[1]).map(([c, n]) =>
+    `<div class="prob"><span>${c}</span><div class="pbar"><div style="width:${100 * n / tot}%"></div></div><span>${n}</span></div>`).join("") || '<p class="muted">No requests yet.</p>';
+  const m = await fetch("/api/admin/mapping", { headers: hdr() });
+  $("mapping").value = JSON.stringify(await m.json(), null, 2);
+  $("statsCard").hidden = $("mapCard").hidden = false;
+}
+async function save() {
+  err(""); $("saved").hidden = true;
+  let body;
+  try { body = JSON.parse($("mapping").value); } catch { err("The mapping is not valid JSON."); return; }
+  const r = await fetch("/api/admin/mapping", { method: "PUT", headers: hdr(), body: JSON.stringify(body) });
+  if (r.ok) $("saved").hidden = false; else err((await r.json()).detail);
+}
+$("load").addEventListener("click", load);
+$("save").addEventListener("click", save);
+</script>
+</body>
+</html>

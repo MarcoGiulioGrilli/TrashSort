@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TrashSort</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="logo" aria-hidden="true">♻</span> TrashSort</div>
+  <label class="muni">Municipality
+    <select id="municipality" aria-label="Municipality"></select>
+  </label>
+</header>
+
+<main>
+  <section class="intro">
+    <h1>Which bin does it go in?</h1>
+    <p>Take or upload a photo of <strong>one</strong> waste item. TrashSort tells you the material and the container to use.</p>
+  </section>
+
+  <section class="card upload" id="drop">
+    <input type="file" id="file" accept="image/jpeg,image/png" capture="environment" hidden>
+    <img id="preview" alt="" hidden>
+    <div id="placeholder" class="placeholder">
+      <div class="big">📷</div>
+      <p>Drop a photo here</p>
+    </div>
+    <div class="actions">
+      <button class="btn primary" id="pick">Take or choose a photo</button>
+    </div>
+  </section>
+
+  <section class="samples" id="samplesBox" hidden>
+    <p class="muted small">No photo at hand? Try one of these test photos:</p>
+    <div class="sample-row" id="samples"></div>
+  </section>
+
+  <p class="error" id="error" role="alert" hidden></p>
+  <p class="loading" id="loading" hidden>Classifying…</p>
+
+  <section class="card result" id="result" hidden aria-live="polite">
+    <div id="sure">
+      <div class="bin" id="bin">
+        <div class="bin-label">Put it in the</div>
+        <div class="bin-name" id="binName"></div>
+      </div>
+      <div class="material">
+        <span>Material</span>
+        <strong id="material"></strong>
+      </div>
+      <div class="conf">
+        <div class="conf-row"><span>Confidence</span><strong id="confText"></strong></div>
+        <div class="bar"><div id="confBar"></div></div>
+      </div>
+      <p class="explain" id="explain"></p>
+    </div>
+
+    <div id="unsure" hidden>
+      <h2>We're not sure about this one</h2>
+      <p class="muted">The model's confidence is below <span id="thr"></span>. It is most likely one of these:</p>
+      <div class="alts" id="alts"></div>
+    </div>
+
+    <details class="details">
+      <summary>Details</summary>
+      <div id="probs"></div>
+      <p class="muted small" id="meta"></p>
+    </details>
+
+    <div class="feedback" id="feedback">
+      <h3>Was this right?</h3>
+      <div class="actions">
+        <button class="btn" id="yes">Yes</button>
+        <button class="btn" id="no">No, it's something else</button>
+      </div>
+      <div id="correct" hidden>
+        <p class="muted">What material is it?</p>
+        <div class="chips" id="chips"></div>
+      </div>
+      <label class="consent"><input type="checkbox" id="consent"> Let TrashSort keep this photo to improve the model (optional)</label>
+      <p class="thanks" id="thanks" hidden>Thanks, your answer was saved.</p>
+    </div>
+  </section>
+
+  <p class="disclaimer">TrashSort gives indicative advice. Always follow your municipality's rules.</p>
+</main>
+
+<script src="/static/app.js"></script>
+</body>
+</html>

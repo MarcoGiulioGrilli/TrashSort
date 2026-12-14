@@ -1,0 +1,13 @@
+services:
+  trashsort:
+    build: .
+    image: trashsort:1.0
+    ports:
+      - "8000:8000"
+    environment:
+      ADMIN_TOKEN: "trashsort-admin"   # change before any real use
+      CONFIDENCE_THRESHOLD: "0.6"
+    volumes:
+      - trashsort-data:/data
+volumes:
+  trashsort-data:

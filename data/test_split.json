@@ -1,0 +1,1522 @@
+[
+{
+"path": "data/trashnet/metal/metal174.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/plastic/plastic441.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/cardboard/cardboard24.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/glass/glass183.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/glass/glass401.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/plastic/plastic316.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/metal/metal399.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/plastic/plastic293.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/paper/paper570.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/paper/paper362.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/trash/trash66.jpg",
+"label": "trash"
+},
+{
+"path": "data/trashnet/glass/glass75.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/paper/paper427.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/cardboard/cardboard291.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/metal/metal273.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/plastic/plastic259.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/cardboard/cardboard365.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/paper/paper95.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/metal/metal247.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/plastic/plastic123.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/paper/paper435.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/paper/paper358.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/paper/paper592.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/plastic/plastic199.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/cardboard/cardboard306.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/glass/glass473.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/metal/metal90.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/paper/paper225.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/cardboard/cardboard345.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/paper/paper584.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/metal/metal352.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/metal/metal93.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/metal/metal98.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/plastic/plastic455.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/trash/trash130.jpg",
+"label": "trash"
+},
+{
+"path": "data/trashnet/glass/glass69.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/cardboard/cardboard155.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/paper/paper140.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/metal/metal169.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/cardboard/cardboard5.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/metal/metal317.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/metal/metal254.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/trash/trash92.jpg",
+"label": "trash"
+},
+{
+"path": "data/trashnet/paper/paper293.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/paper/paper66.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/glass/glass400.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/glass/glass55.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/metal/metal132.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/paper/paper480.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/paper/paper164.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/cardboard/cardboard171.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/metal/metal116.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/paper/paper157.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/metal/metal388.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/paper/paper268.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/metal/metal55.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/paper/paper93.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/paper/paper320.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/metal/metal64.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/paper/paper109.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/metal/metal167.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/metal/metal364.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/paper/paper345.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/plastic/plastic341.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/cardboard/cardboard223.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/paper/paper471.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/cardboard/cardboard382.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/cardboard/cardboard295.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/cardboard/cardboard243.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/paper/paper113.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/paper/paper8.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/plastic/plastic177.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/glass/glass240.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/glass/glass150.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/plastic/plastic9.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/trash/trash8.jpg",
+"label": "trash"
+},
+{
+"path": "data/trashnet/plastic/plastic359.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/paper/paper396.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/cardboard/cardboard336.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/paper/paper153.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/plastic/plastic5.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/glass/glass6.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/trash/trash106.jpg",
+"label": "trash"
+},
+{
+"path": "data/trashnet/paper/paper340.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/glass/glass230.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/cardboard/cardboard143.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/plastic/plastic245.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/glass/glass269.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/cardboard/cardboard214.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/cardboard/cardboard294.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/plastic/plastic479.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/paper/paper138.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/glass/glass21.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/metal/metal2.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/glass/glass489.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/cardboard/cardboard117.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/paper/paper498.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/glass/glass128.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/plastic/plastic10.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/glass/glass208.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/glass/glass355.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/plastic/plastic256.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/plastic/plastic314.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/glass/glass381.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/metal/metal379.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/plastic/plastic284.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/cardboard/cardboard245.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/glass/glass228.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/paper/paper179.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/glass/glass340.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/paper/paper338.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/glass/glass181.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/glass/glass294.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/metal/metal218.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/paper/paper110.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/metal/metal224.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/plastic/plastic196.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/plastic/plastic368.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/glass/glass242.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/paper/paper370.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/paper/paper313.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/plastic/plastic295.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/glass/glass58.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/paper/paper241.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/cardboard/cardboard179.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/plastic/plastic272.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/plastic/plastic73.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/metal/metal402.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/paper/paper490.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/glass/glass97.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/paper/paper82.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/trash/trash74.jpg",
+"label": "trash"
+},
+{
+"path": "data/trashnet/cardboard/cardboard249.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/metal/metal154.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/plastic/plastic454.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/plastic/plastic167.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/trash/trash107.jpg",
+"label": "trash"
+},
+{
+"path": "data/trashnet/glass/glass235.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/paper/paper232.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/plastic/plastic398.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/plastic/plastic38.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/glass/glass320.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/plastic/plastic355.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/paper/paper357.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/plastic/plastic456.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/cardboard/cardboard372.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/cardboard/cardboard191.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/glass/glass133.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/trash/trash25.jpg",
+"label": "trash"
+},
+{
+"path": "data/trashnet/paper/paper78.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/trash/trash101.jpg",
+"label": "trash"
+},
+{
+"path": "data/trashnet/paper/paper530.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/cardboard/cardboard60.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/plastic/plastic13.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/metal/metal243.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/paper/paper365.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/paper/paper378.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/plastic/plastic86.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/paper/paper508.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/cardboard/cardboard302.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/paper/paper94.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/paper/paper442.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/paper/paper216.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/glass/glass109.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/paper/paper20.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/paper/paper28.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/glass/glass18.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/cardboard/cardboard97.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/paper/paper101.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/paper/paper86.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/metal/metal406.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/metal/metal166.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/paper/paper172.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/cardboard/cardboard392.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/paper/paper52.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/metal/metal259.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/glass/glass74.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/cardboard/cardboard381.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/cardboard/cardboard251.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/cardboard/cardboard244.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/paper/paper379.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/trash/trash31.jpg",
+"label": "trash"
+},
+{
+"path": "data/trashnet/plastic/plastic304.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/paper/paper528.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/glass/glass11.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/glass/glass275.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/metal/metal13.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/paper/paper406.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/plastic/plastic405.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/cardboard/cardboard84.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/paper/paper539.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/cardboard/cardboard27.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/glass/glass500.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/cardboard/cardboard19.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/paper/paper460.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/paper/paper34.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/metal/metal362.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/glass/glass39.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/plastic/plastic363.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/paper/paper263.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/glass/glass137.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/glass/glass488.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/paper/paper122.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/metal/metal217.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/plastic/plastic324.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/cardboard/cardboard80.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/cardboard/cardboard67.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/paper/paper310.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/glass/glass214.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/trash/trash108.jpg",
+"label": "trash"
+},
+{
+"path": "data/trashnet/plastic/plastic135.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/cardboard/cardboard43.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/cardboard/cardboard41.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/cardboard/cardboard49.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/paper/paper525.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/glass/glass348.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/trash/trash40.jpg",
+"label": "trash"
+},
+{
+"path": "data/trashnet/paper/paper456.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/plastic/plastic4.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/paper/paper6.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/cardboard/cardboard99.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/plastic/plastic60.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/plastic/plastic109.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/trash/trash89.jpg",
+"label": "trash"
+},
+{
+"path": "data/trashnet/glass/glass359.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/cardboard/cardboard154.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/glass/glass141.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/glass/glass376.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/glass/glass211.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/metal/metal129.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/cardboard/cardboard111.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/paper/paper518.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/plastic/plastic102.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/plastic/plastic367.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/plastic/plastic116.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/cardboard/cardboard220.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/cardboard/cardboard37.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/cardboard/cardboard333.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/metal/metal53.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/glass/glass313.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/plastic/plastic480.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/metal/metal160.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/glass/glass19.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/paper/paper272.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/cardboard/cardboard195.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/plastic/plastic435.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/metal/metal9.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/cardboard/cardboard377.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/glass/glass461.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/cardboard/cardboard293.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/glass/glass327.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/metal/metal397.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/trash/trash117.jpg",
+"label": "trash"
+},
+{
+"path": "data/trashnet/cardboard/cardboard71.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/paper/paper251.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/glass/glass5.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/glass/glass404.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/metal/metal260.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/glass/glass140.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/metal/metal87.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/plastic/plastic347.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/cardboard/cardboard269.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/paper/paper390.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/plastic/plastic214.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/metal/metal369.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/glass/glass119.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/trash/trash67.jpg",
+"label": "trash"
+},
+{
+"path": "data/trashnet/glass/glass483.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/glass/glass494.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/plastic/plastic436.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/trash/trash62.jpg",
+"label": "trash"
+},
+{
+"path": "data/trashnet/glass/glass131.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/trash/trash30.jpg",
+"label": "trash"
+},
+{
+"path": "data/trashnet/glass/glass263.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/paper/paper394.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/paper/paper25.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/paper/paper527.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/cardboard/cardboard110.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/paper/paper23.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/paper/paper61.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/cardboard/cardboard102.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/metal/metal297.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/plastic/plastic319.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/glass/glass36.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/metal/metal386.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/paper/paper359.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/glass/glass490.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/plastic/plastic97.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/paper/paper148.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/glass/glass480.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/metal/metal173.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/paper/paper221.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/glass/glass107.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/glass/glass130.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/metal/metal311.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/metal/metal140.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/glass/glass459.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/plastic/plastic418.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/cardboard/cardboard286.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/cardboard/cardboard34.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/metal/metal184.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/paper/paper38.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/plastic/plastic394.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/metal/metal11.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/cardboard/cardboard163.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/paper/paper111.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/paper/paper112.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/metal/metal389.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/paper/paper535.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/plastic/plastic234.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/plastic/plastic373.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/metal/metal215.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/plastic/plastic96.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/glass/glass245.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/metal/metal126.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/trash/trash86.jpg",
+"label": "trash"
+},
+{
+"path": "data/trashnet/glass/glass431.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/cardboard/cardboard341.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/metal/metal235.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/plastic/plastic379.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/metal/metal290.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/plastic/plastic264.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/paper/paper190.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/metal/metal301.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/metal/metal331.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/metal/metal365.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/metal/metal152.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/plastic/plastic429.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/metal/metal103.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/plastic/plastic204.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/metal/metal392.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/paper/paper547.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/glass/glass370.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/cardboard/cardboard337.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/trash/trash85.jpg",
+"label": "trash"
+},
+{
+"path": "data/trashnet/plastic/plastic392.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/glass/glass322.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/glass/glass184.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/cardboard/cardboard128.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/paper/paper473.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/glass/glass160.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/plastic/plastic277.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/metal/metal179.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/glass/glass385.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/plastic/plastic354.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/paper/paper243.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/metal/metal373.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/plastic/plastic309.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/metal/metal3.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/cardboard/cardboard181.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/plastic/plastic90.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/cardboard/cardboard10.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/plastic/plastic261.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/metal/metal57.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/glass/glass166.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/plastic/plastic371.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/glass/glass27.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/plastic/plastic362.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/paper/paper235.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/paper/paper160.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/paper/paper526.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/plastic/plastic36.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/plastic/plastic87.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/cardboard/cardboard316.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/cardboard/cardboard148.jpg",
+"label": "cardboard"
+},
+{
+"path": "data/trashnet/paper/paper124.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/glass/glass304.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/glass/glass25.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/glass/glass259.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/plastic/plastic282.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/plastic/plastic62.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/glass/glass265.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/plastic/plastic385.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/plastic/plastic24.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/metal/metal358.jpg",
+"label": "metal"
+},
+{
+"path": "data/trashnet/plastic/plastic67.jpg",
+"label": "plastic"
+},
+{
+"path": "data/trashnet/trash/trash104.jpg",
+"label": "trash"
+},
+{
+"path": "data/trashnet/glass/glass201.jpg",
+"label": "glass"
+},
+{
+"path": "data/trashnet/paper/paper519.jpg",
+"label": "paper"
+},
+{
+"path": "data/trashnet/glass/glass234.jpg",
+"label": "glass"
+}
+]

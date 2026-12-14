@@ -1,0 +1,15 @@
+# Only app/, model/*.tflite, samples/ and requirements.txt go into the image
+.git
+data/
+training/
+weights/
+results/
+figures/
+docs/
+work/
+tests/
+eval/
+model/*.keras
+**/__pycache__
+*.pyc
+.pytest_cache/
