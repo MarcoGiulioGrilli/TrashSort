@@ -23,7 +23,7 @@ docker run --rm -p 8000:8000 trashsort:1.0
 
 | # | Group | Person | Laptop / OS | CPU | Docker version | Build time | Steps 1–7 OK | Date | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | TrashSort | Marco Giulio Grilli | MacBook Pro, macOS | | Docker Desktop | 14 s* | ✅ | 13-Dec-2026 | *after the base image download; avg. inference 33 ms |
+| 1 | TrashSort | Marco Giulio Grilli | MacBook Pro, macOS | Apple M1 Pro (arm64) | Docker Desktop | 14 s* | ✅ | 13-Dec-2026 | *after the base image download; avg. inference 33 ms |
 | 2 | TrashSort | Carolina Garza Bravo | | | | | | | |
 | 3 | TrashSort | Daniel Alfredo Aucatoma Guaman | | | | | | | |
 | 4 | Assigned group | | | | | | | | |
