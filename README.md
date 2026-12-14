@@ -10,9 +10,9 @@ of the municipality (Madrid by default).
 
 | Milestone | Content | Where |
 |---|---|---|
-| 1 | Problem, requirements, architecture, Model Card (MobileNetV2) and Data Card (TrashNet) | [Milestone 1 report](docs/Milestone1_report.pdf), [presentation](docs/TrashSort_Milestone1.pptx) |
-| 2 | Fine-tuning with a Design of Experiments (3² factorial with blocks, 45 runs) and final model | [Milestone 2 report](docs/Milestone2_report.pdf), [presentation](docs/TrashSort_Milestone2.pptx), [`training/`](training), [`results/`](results) |
-| 3 | User interface and Docker container | this README, [`app/`](app), [`Dockerfile`](Dockerfile), [Milestone 3 report](docs/Milestone3_report.pdf), [presentation](docs/TrashSort_Milestone3.pptx) |
+| 1 | Problem, requirements, architecture, Model Card (MobileNetV2) and Data Card (TrashNet) | [Milestone 1 report](docs/Milestone1_report.pdf), [presentation](docs/TrashSort_Milestone1.pdf) |
+| 2 | Fine-tuning with a Design of Experiments (3² factorial with blocks, 45 runs) and final model | [Milestone 2 report](docs/Milestone2_report.pdf), [presentation](docs/TrashSort_Milestone2.pdf), [`training/`](training), [`results/`](results) |
+| 3 | User interface and Docker container | this README, [`app/`](app), [`Dockerfile`](Dockerfile), [Milestone 3 report](docs/Milestone3_report.pdf), [presentation](docs/TrashSort_Milestone3.pdf) |
 
 <p align="center"><img src="docs/screenshots/m_home.png" width="230" alt="Start screen"> <img src="docs/screenshots/m_result.png" width="230" alt="Confident result"> <img src="docs/screenshots/m_unsure.png" width="230" alt="Unsure result"></p>
 
@@ -25,7 +25,7 @@ of the municipality (Madrid by default).
 | [Milestone 1 report](docs/Milestone1_report.pdf) | Problem and context, functional and non-functional requirements (FR1–FR7, NFR1–NFR7), architecture, choice of the model, Model Card of MobileNetV2, Data Card of TrashNet |
 | [Milestone 2 report](docs/Milestone2_report.pdf) | Design of Experiments for fine-tuning: factors and levels, randomisation, ANOVA with blocks, assumptions (Shapiro-Wilk, Levene), Tukey HSD, estimated marginal means, final model and its Model Card |
 | [Milestone 3 report](docs/Milestone3_report.pdf) | Deployment architecture, DL component in production (TFLite, parity check, threshold, versioning), user interface, REST API, Docker packaging, verification (tests, end-to-end evaluation, photos from outside TrashNet, requirements), limitations |
-| Presentations: [Milestone 1](docs/TrashSort_Milestone1.pptx) · [Milestone 2](docs/TrashSort_Milestone2.pptx) · [Milestone 3](docs/TrashSort_Milestone3.pptx) | Slides presented in class for each milestone |
+| Presentations: [Milestone 1](docs/TrashSort_Milestone1.pdf) · [Milestone 2](docs/TrashSort_Milestone2.pdf) · [Milestone 3](docs/TrashSort_Milestone3.pdf) | Slides presented in class for each milestone (PDF) |
 | [VERIFICATION.md](VERIFICATION.md) | Checklist and results of the Docker test on the 6 laptops |
 | [UI screenshots](docs/screenshots) | Citizen interface (phone and desktop) and admin page |
 
