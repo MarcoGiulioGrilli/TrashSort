@@ -21,11 +21,11 @@ docker run --rm -p 8000:8000 trashsort:1.0
 
 ## Results
 
-| # | Group | Person | Laptop / OS | CPU | Docker version | Build time | Steps 1–7 OK | Date | Notes |
+| # | Group | Person | Laptop / OS | CPU | Docker version | Build time | Steps 1–7 OK | Date | Notes  |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | TrashSort | Marco Giulio Grilli | MacBook Pro, macOS | Apple M1 Pro (arm64) | Docker Desktop | 14 s* | ✅ | 13-Dec-2026 | *after the base image download; avg. inference 33 ms |
 | 2 | TrashSort | Carolina Garza Bravo | | | | | | | |
-| 3 | TrashSort | Daniel Alfredo Aucatoma Guaman | | | | | | | |
+| 3 | TrashSort | Daniel Alfredo Aucatoma Guaman | HP Laptop, Ubuntu | Intel Core i5 x86_64| Docker Desktop| 1min 30s*| ✅| 14-Dec-2026| *build time affected by base image download, inference took 5.8ms |
 | 4 | Assigned group | | | | | | | | |
 | 5 | Assigned group | | | | | | | | |
 | 6 | Assigned group | | | | | | | | |
