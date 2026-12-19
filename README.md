@@ -43,6 +43,40 @@ docker build -t trashsort:1.0 .
 docker run --rm -p 8000:8000 trashsort:1.0
 ```
 
+### Run with Docker Compose
+
+Save this as `docker-compose.yml` to run the published v1.0.0 image without building it locally:
+
+```yaml
+services:
+  trashsort:
+    image: ghcr.io/marcogiuliogrilli/trashsort:v1.0.0
+    ports:
+      - "8000:8000"
+    environment:
+      ADMIN_TOKEN: "trashsort-admin"
+      CONFIDENCE_THRESHOLD: "0.6"
+    volumes:
+      - trashsort-data:/data
+
+volumes:
+  trashsort-data:
+```
+
+From the folder containing `docker-compose.yml`, start the app with:
+
+```bash
+docker compose up -d
+```
+
+Open http://localhost:8000. Compose stores app data in a named volume, so feedback and admin mapping changes persist between restarts.
+
+To stop the app:
+
+```bash
+docker compose down
+```
+
 Without git: on the repository page click **Code → Download ZIP**, unzip it and open a terminal inside the folder.
 
 The first build needs internet and takes 1–3 minutes. The app is ready when the terminal shows
